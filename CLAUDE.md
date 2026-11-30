@@ -99,7 +99,8 @@ Read a few existing episodes in the same series first and match them.
 - `activity`: safe for young children, no screens, no special supplies, no cooking with heat or sharp tools.
 - `remember`: one short line a child can repeat.
 - Islamic content: keep it gentle and accurate. Don't quote Qur'an verses or hadith unless Muneef gives you the exact
-  wording and source. Use the phrases as the stories do (Bismillah, Alhamdulillah, InshaAllah, MashaAllah, SubhanAllah, salam).
+  wording and source. Use the phrases as the stories do (Bismillah, Alhamdulillah, In Sha Allah, MashaAllah, SubhanAllah, salam).
+  Always write **In Sha Allah** (not InshaAllah or insha'Allah).
 - Arabic series titles and text stay in Arabic, written by Muneef. Don't translate or write Arabic yourself.
 
 ## Changing what the app shows
