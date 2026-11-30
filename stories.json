@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-12-01",
   "series": [
     {
       "slug": "little-village",
@@ -74,6 +74,7 @@
     "PaVZEhX26_o"
   ],
   "latest": [
+    "Qm2WnA7LaNA",
     "aEs285cUqiU",
     "qawffEphpEI",
     "A7fapIIiOCc",
@@ -1412,6 +1413,32 @@
           "text": "Walk around the house together and put away toys, shoes or books that someone might trip over. Practise telling a grown-up straight away if you ever see something broken or sharp."
         },
         "remember": "I help make the path safe, and Allah sees the good I do."
+      }
+    },
+    {
+      "id": "Qm2WnA7LaNA",
+      "series": "little-village",
+      "ep": 6,
+      "release": "2026-12-04T00:00:00+13:00",
+      "title": "Maryam's Grumpy Morning",
+      "summary": "It's a grey, drizzly morning and Maryam wakes up grumpy, and soon her frown rubs off on Alaya too. At the masjid, Ustadah Amina's warm smile helps turn Maryam's morning around.",
+      "values": [
+        "kindness",
+        "feelings",
+        "friendship"
+      ],
+      "guide": {
+        "before": "Ask: what helps you feel better when you wake up grumpy?",
+        "talk": [
+          "How did Maryam feel at the start of the story?",
+          "What happened when Ustadah Amina smiled at her?",
+          "Who could you share a smile with today?"
+        ],
+        "activity": {
+          "title": "Pass the smile",
+          "text": "Sit together in a circle and take turns passing a smile to the next person. Then draw faces showing different feelings and talk about what might help each one."
+        },
+        "remember": "A smile is a little gift I can give."
       }
     }
   ]
