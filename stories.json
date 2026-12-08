@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "series": [
     {
       "slug": "little-village",
@@ -74,6 +74,7 @@
     "PaVZEhX26_o"
   ],
   "latest": [
+    "Yy6y3sqAgNM",
     "Qm2WnA7LaNA",
     "aEs285cUqiU",
     "qawffEphpEI",
@@ -1439,6 +1440,31 @@
           "text": "Sit together in a circle and take turns passing a smile to the next person. Then draw faces showing different feelings and talk about what might help each one."
         },
         "remember": "A smile is a little gift I can give."
+      }
+    },
+    {
+      "id": "Yy6y3sqAgNM",
+      "series": "little-village",
+      "ep": 7,
+      "release": "2026-12-11T00:00:00+13:00",
+      "title": "Haya's Too-Big Plate",
+      "summary": "At Uncle Hadi's picnic, Haya piles her plate sky-high, but soon her tummy is full and there's lots left over. A walk through the garden shows her how much care goes into one little bread roll.",
+      "values": [
+        "moderation",
+        "gratitude"
+      ],
+      "guide": {
+        "before": "Ask: what do we do when our tummy is full but there's still food on our plate?",
+        "talk": [
+          "Why did Haya put so much food on her plate?",
+          "What did Uncle Hadi show her about making bread?",
+          "What could we do with food we can't finish?"
+        ],
+        "activity": {
+          "title": "Small first helping",
+          "text": "At your next meal, start with a small helping and ask for more if you're still hungry. Together, wrap up any leftovers to save for later and talk about the people who helped bring the food to your table."
+        },
+        "remember": "I take a little, and I can always ask for more."
       }
     }
   ]
