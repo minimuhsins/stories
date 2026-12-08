@@ -11,6 +11,17 @@ const file = process.argv[2] ?? join(root, 'stories.json');
 const allowed = JSON.parse(readFileSync(join(root, 'allowed.json'), 'utf8'));
 const SERIES = new Set(allowed.series.map((s) => s.slug));
 const VALUES = new Set(allowed.values);
+const OLD_SERIES = new Set(SERIES);
+const OLD_VALUES = new Set(VALUES);
+const TEXT_KEYS = new Set(Object.keys(JSON.parse(readFileSync(join(root, 'text-defaults.json'), 'utf8'))));
+// Pictures published next to stories.json: covers/ (hero cards) and images/ (series art and more).
+const IMG_PATH = /^(covers|images)\/[A-Za-z0-9_\-/]{1,80}\.(webp|jpg|jpeg|png)$/;
+const checkImg = (where, v) => {
+  if (typeof v !== 'string' || !IMG_PATH.test(v) || v.includes('..')) return err(`${where} must look like images/name.webp`);
+  if (!existsSync(join(root, v))) return err(`${where}: ${v} isn't in the repository`);
+  if (statSync(join(root, v)).size > 300 * 1024) warn(`${where}: ${v} is over 300 KB; make it smaller so it loads quickly`);
+};
+const isStrMax = (v, max) => typeof v === 'string' && v.trim().length > 0 && v.length <= max;
 
 const errors = [];
 const warnings = [];
@@ -27,6 +38,65 @@ try {
 } catch (e) {
   console.error(`✗ ${file} is not valid JSON: ${e.message}`);
   process.exit(1);
+}
+
+// Series details (app 1.0.4+): changes to built-in series, and new series with a name and a picture.
+if (data.seriesInfo !== undefined) {
+  if (!data.seriesInfo || typeof data.seriesInfo !== 'object' || Array.isArray(data.seriesInfo)) err('"seriesInfo" must be an object of series slugs');
+  else for (const [slug, r] of Object.entries(data.seriesInfo)) {
+    const at = `seriesInfo.${slug}`;
+    if (!/^[a-z0-9-]{2,30}$/.test(slug)) { err(`${at}: slug must be lowercase letters, numbers and dashes`); continue; }
+    if (!r || typeof r !== 'object') { err(`${at} must be an object`); continue; }
+    const isNew = !SERIES.has(slug);
+    if (isNew && (!isStrMax(r.name, 60) || r.art === undefined)) { err(`${at}: a new series needs "name" and "art"`); continue; }
+    for (const [k, max] of [['name', 60], ['place', 60], ['tagline', 160], ['about', 600], ['upcoming', 60]]) if (r[k] !== undefined && !isStrMax(r[k], max)) err(`${at}.${k} must be text up to ${max} characters`);
+    if (r.cast !== undefined && (!Array.isArray(r.cast) || r.cast.length > 12 || !r.cast.every((c) => isStrMax(c, 30)))) err(`${at}.cast must list up to 12 names`);
+    if (r.art !== undefined) checkImg(`${at}.art`, r.art);
+    if (r.title !== undefined) checkImg(`${at}.title`, r.title);
+    if (r.bg !== undefined && !/^#[0-9A-Fa-f]{6}$/.test(r.bg)) err(`${at}.bg must be a colour like #E9DCBC`);
+    const known = new Set(['name', 'place', 'tagline', 'about', 'cast', 'upcoming', 'art', 'title', 'bg']);
+    for (const k of Object.keys(r)) if (!known.has(k)) warn(`${at}: unknown field "${k}" will be ignored by the app`);
+    if (isNew) { SERIES.add(slug); warn(`${at} is a new series: only app 1.0.4 and later show it`); }
+  }
+}
+
+// Topic labels (app 1.0.4+): new wording for built-in topics, and new topics with a label and a line.
+if (data.values !== undefined) {
+  if (!data.values || typeof data.values !== 'object' || Array.isArray(data.values)) err('"values" must be an object of topic keys');
+  else for (const [k, r] of Object.entries(data.values)) {
+    const at = `values.${k}`;
+    if (!/^[a-z][a-z0-9-]{1,24}$/.test(k)) { err(`${at}: key must be lowercase letters, numbers and dashes`); continue; }
+    if (!r || typeof r !== 'object') { err(`${at} must be an object`); continue; }
+    if (r.label !== undefined && !isStrMax(r.label, 30)) err(`${at}.label must be text up to 30 characters`);
+    if (r.line !== undefined && !isStrMax(r.line, 120)) err(`${at}.line must be text up to 120 characters`);
+    if (!VALUES.has(k)) {
+      if (!isStrMax(r.label, 30) || !isStrMax(r.line, 120)) { err(`${at}: a new topic needs "label" and "line"`); continue; }
+      VALUES.add(k); warn(`${at} is a new topic: only app 1.0.4 and later show it`);
+    }
+  }
+}
+
+// The app's own wording (app 1.0.4+). Keys and built-in wording are in text-defaults.json.
+if (data.text !== undefined) {
+  if (!data.text || typeof data.text !== 'object' || Array.isArray(data.text)) err('"text" must be an object');
+  else for (const [k, v] of Object.entries(data.text)) {
+    if (!TEXT_KEYS.has(k)) err(`text.${k} isn't a wording key the app knows (see text-defaults.json)`);
+    else if (!isStrMax(v, 400)) err(`text.${k} must be text up to 400 characters`);
+  }
+}
+
+// Links in the Grown-ups' corner (app 1.0.4+).
+if (data.links !== undefined) {
+  const L2 = data.links, https = (v) => typeof v === 'string' && v.length <= 200 && /^https:\/\/\S+$/.test(v);
+  if (!L2 || typeof L2 !== 'object' || Array.isArray(L2)) err('"links" must be an object');
+  else {
+    for (const k of ['youtube', 'book']) if (L2[k] !== undefined && !https(L2[k])) err(`links.${k} must be an https:// address`);
+    if (L2.email !== undefined && !/^[^\s@]{1,64}@[^\s@]{1,100}\.[a-z]{2,}$/i.test(L2.email)) err('links.email must be an email address');
+    if (L2.social !== undefined) {
+      if (!L2.social || typeof L2.social !== 'object' || Array.isArray(L2.social)) err('links.social must be an object of name: address');
+      else for (const [n, u] of Object.entries(L2.social)) if (!isStrMax(n, 30) || !https(u)) err(`links.social.${n} must be an https:// address`);
+    }
+  }
 }
 
 if (data.schema !== 1) err('"schema" must be 1');
@@ -141,6 +211,13 @@ if (Array.isArray(data.featured)) {
 }
 for (const e of eps) if (!hidden.has(e.series) && Array.isArray(data.latest) && !data.latest.includes(e.id)) warn(`"${e.title}" (${e.id}) isn't in "latest", so it won't appear in the Latest row`);
 
+// Apps older than 1.0.4 don't know new series or topics. They drop those episodes, and they reject the
+// whole list if more than a fifth of it looks unknown, so keep new-only episodes well under that.
+{
+  const unknownToOld = eps.filter((e) => e && (!OLD_SERIES.has(e.series) || !(e.values || []).some((v) => OLD_VALUES.has(v)))).length;
+  if (unknownToOld > eps.length * 0.15) err(`${unknownToOld} of ${eps.length} episodes use new series or only new topics. Apps older than 1.0.4 would reject the whole list above 20%; keep it under 15% until most families have updated.`);
+  else if (unknownToOld) warn(`${unknownToOld} episode(s) use new series or only new topics: apps older than 1.0.4 skip them`);
+}
 for (const w of warnings) console.warn(`! ${w}`);
 if (errors.length) {
   for (const e of errors) console.error(`✗ ${e}`);

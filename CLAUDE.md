@@ -9,8 +9,10 @@ Children see whatever is in this file, so be careful and always show Muneef the 
 ## Files
 
 - `stories.json` is the story list the app reads. Edit only this file for normal updates.
-- `allowed.json` lists the series and values the app knows. **Don't add to it.** A new series or value
-  needs new artwork and labels in the app, which means an app update first.
+- `allowed.json` lists the series and values built into the app. **Don't add to it.** New series and topics
+  go in `stories.json` (`seriesInfo` and `values`, below) instead.
+- `text-defaults.json` lists every piece of app wording that `stories.json` can change, with the built-in wording.
+- `covers/` holds hero pictures and `images/` holds other pictures (series art). Both are published with the list.
 - `scripts/validate.mjs` checks `stories.json`. GitHub runs it before publishing and refuses to publish if it fails.
 
 ## stories.json
@@ -133,6 +135,39 @@ all its episodes everywhere (Home, Search, Stickers, Watch next). Keep hidden ep
 - Titles: max 40 characters, same house style (short, warm, no emojis).
 - Episodes in a hidden series can't be used in `featured`, `popular` or a `list` section (the check will say so).
 
+### Series, topics, wording and links (app 1.0.4 and later)
+
+All optional. Leave a field out to keep the app's built-in version; removing a change puts the built-in one back.
+Older app versions ignore these.
+
+```jsonc
+"seriesInfo": {
+  "little-village": {                       // change a built-in series: any of these fields
+    "name": "The Little Village",           // max 60 characters
+    "tagline": "One line about the series.", // max 160
+    "about": "A few sentences for the series page.", // max 600
+    "cast": ["Zaynab", "Haya"],             // up to 12 names
+    "art": "images/little-village.webp",   // series tile and page picture (landscape, no title on it)
+    "bg": "#E9DCBC"                         // background colour behind the picture
+  },
+  "new-series": { "name": "New Series", "art": "images/new-series.webp", "about": "…" } // a new series needs name and art
+},
+"values": {
+  "kindness": { "label": "Kindness", "line": "Being gentle and good to everyone." }, // change a topic
+  "new-topic": { "label": "New topic", "line": "One short line." }                 // a new topic needs both
+},
+"text": { "comingSoon": "This story arrives soon, In Sha Allah." }, // keys from text-defaults.json only
+"links": { "youtube": "https://…", "book": "https://…", "email": "…", "social": { "Instagram": "https://…" } }
+```
+
+- A new series also needs an entry in `series` (with `"show": true`) to appear, and episodes that use its slug.
+- Pictures: save to `images/<name>.webp`, landscape about 1280×720, under 200 KB. The check makes sure the file exists.
+  If a picture can't load, the app shows its built-in one.
+- Wording follows the house style, and `links` are the only place web addresses belong.
+- Apps older than 1.0.4 skip episodes in new series or with only new topics, and reject the whole list if more than
+  a fifth of it is unknown to them. The check stops at 15%, so add new series gradually until most families have updated.
+- Show Muneef every change before publishing, as for episodes.
+
 ## Other changes
 
 - **Removing a story:** take it out of `episodes`, `latest` and `featured`. It disappears from the app on the next refresh.
@@ -142,5 +177,5 @@ all its episodes everywhere (Home, Search, Stickers, Watch next). Keep hidden ep
 
 - Never add videos that aren't from the MiniMuhsins YouTube channel.
 - Never add links, web addresses or contact details to any text.
-- Never change `schema`, `allowed.json` or the publish workflow without Muneef asking. (He asked for the covers folder to be published, 22 Nov 2026.)
+- Never change `schema`, `allowed.json` or the publish workflow without Muneef asking. (He asked for the covers folder to be published, 22 Nov 2026, and for the app to be changeable from here, 8 Dec 2026.)
 - Never push to `main` without running the check and getting Muneef's OK.
