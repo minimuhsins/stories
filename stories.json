@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "series": [
     {
       "slug": "little-village",
@@ -74,6 +74,7 @@
     "PaVZEhX26_o"
   ],
   "latest": [
+    "WaE16Ce0yrA",
     "Yy6y3sqAgNM",
     "Qm2WnA7LaNA",
     "aEs285cUqiU",
@@ -1465,6 +1466,32 @@
           "text": "At your next meal, start with a small helping and ask for more if you're still hungry. Together, wrap up any leftovers to save for later and talk about the people who helped bring the food to your table."
         },
         "remember": "I take a little, and I can always ask for more."
+      }
+    },
+    {
+      "id": "WaE16Ce0yrA",
+      "series": "little-village",
+      "ep": 8,
+      "release": "2026-12-18T00:00:00+13:00",
+      "title": "Maryam's Prickly Hugs",
+      "summary": "Maryam loves big, squeezy hugs, but her prickly hugs make Alaya uncomfortable. The two friends learn two Hug Rules: ask first, and stop means stop.",
+      "values": [
+        "friendship",
+        "feelings",
+        "manners"
+      ],
+      "guide": {
+        "before": "Ask: how do you like to say hello to a friend?",
+        "talk": [
+          "How did Alaya feel when Maryam squeezed her?",
+          "What should we do when someone says “Please stop”?",
+          "What could you offer a friend instead of a hug?"
+        ],
+        "activity": {
+          "title": "Hug, high five or wave?",
+          "text": "Take turns asking each other, “Would you like a hug, a high five or a wave?” and do whatever the other person chooses. Then practise saying “Please stop” and stopping straight away."
+        },
+        "remember": "I ask first, and stop means stop."
       }
     }
   ]
