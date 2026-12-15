@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "series": [
     {
       "slug": "little-village",
@@ -74,6 +74,7 @@
     "PaVZEhX26_o"
   ],
   "latest": [
+    "kCZqTTIvwqU",
     "WaE16Ce0yrA",
     "Yy6y3sqAgNM",
     "Qm2WnA7LaNA",
@@ -519,7 +520,7 @@
       "series": "zizi",
       "ep": 17,
       "title": "The Raft Race",
-      "summary": "Zizi, Mochi and Kaji race homemade rafts and learn about humility and teamwork.",
+      "summary": "By the gentle stream, Zizi, Mochi and Kaji build their own rafts for a friendly race. Kaji's is bright and fancy, while Zizi and Mochi's is simple and steady. But when the stream takes an unexpected turn, they all learn about humility, teamwork and helping one another.",
       "values": [
         "humility",
         "friendship"
@@ -527,13 +528,14 @@
       "guide": {
         "before": "Ask: how do you feel when you win, or lose, a game?",
         "talk": [
-          "Who wanted to win the most?",
-          "What happened when they worked together?",
-          "What should we say to a friend who loses?"
+          "What happened when Kaji's raft broke apart?",
+          "How did Zizi and Mochi show teamwork and kindness?",
+          "Why is it sometimes better to be humble than to show off?",
+          "How does helping each other make us stronger?"
         ],
         "activity": {
-          "title": "Boat in the bath",
-          "text": "Build a little boat from a sponge or cork and test which one floats best. Cheer for every boat."
+          "title": "Mini raft challenge",
+          "text": "With a grown-up, build a small raft from leaves, twigs or paper and see whose raft floats longest. Pick a simple chore to do together and notice how it feels to help each other, then draw your favourite moment from the raft race."
         },
         "remember": "Winning or losing, I stay kind and humble."
       }
@@ -543,20 +545,20 @@
       "series": "zizi",
       "ep": 18,
       "title": "The Treasure of Shukr",
-      "summary": "Zizi searches for a \"real treasure\" and, with Mochi and Torasan, discovers gratitude.",
+      "summary": "Zizi goes on a quest to find a “real treasure” in the forest, but discovers something far more meaningful along the way. With the help of Mochi and wise Torasan, she learns that shukr (gratitude) turns even the simplest blessings into treasures.",
       "values": [
         "gratitude"
       ],
       "guide": {
         "before": "Ask: what is the most precious thing you have?",
         "talk": [
-          "What treasure was Zizi looking for?",
-          "What did she find instead?",
-          "What does \"shukr\" mean?"
+          "What are three things you're thankful for today?",
+          "How does showing gratitude make us feel happier?",
+          "Can you think of a time when you wanted more but realised what you had was enough?"
         ],
         "activity": {
-          "title": "Shukr treasure box",
-          "text": "Decorate a box. Each night, add a small note or drawing of one thing you're thankful for."
+          "title": "Simple treasures",
+          "text": "Draw or list your “Simple Treasures”: things you love and are grateful for every day, like family, sunshine or your favourite meal."
         },
         "remember": "Alhamdulillah for all my blessings."
       }
@@ -566,7 +568,7 @@
       "series": "zizi",
       "ep": 19,
       "title": "The Little Sparrow's Rescue",
-      "summary": "Zizi and Mochi find an injured sparrow and learn about gentleness and mercy.",
+      "summary": "Zizi and Mochi are enjoying a bright morning in the forest when they discover a tiny injured sparrow hiding behind the leaves. Zizi wants to help, but being gentle isn't always easy for an energetic little ninja bunny!",
       "values": [
         "mercy",
         "kindness"
@@ -574,13 +576,14 @@
       "guide": {
         "before": "Ask: how should we treat animals?",
         "talk": [
-          "What happened to the little sparrow?",
-          "How did Zizi and Mochi help it?",
-          "How can we be gentle with animals at home or outside?"
+          "Why was the sparrow scared at first?",
+          "What does it mean to be gentle? How do we practise gentleness in daily life?",
+          "How does helping animals show kindness that Allah loves?",
+          "When was a time you helped someone smaller or weaker than you?"
         ],
         "activity": {
-          "title": "Bird feeder",
-          "text": "Make a simple feeder with a pine cone, a little nut-free spread and birdseed. Hang it outside and watch who visits."
+          "title": "Gentle hands",
+          "text": "Draw a picture of Zizi, Mochi and the little sparrow. Try a “gentle hands” challenge with slow movements and soft voices, make a kindness checklist for the week, and set out a small seed tray or water dish outdoors for birds."
         },
         "remember": "I am gentle and merciful to animals."
       }
@@ -852,20 +855,20 @@
       "series": "zaynab",
       "ep": 12,
       "title": "The Truthful Glowberries",
-      "summary": "Glowberries shine with truth. When Tobi hides one for himself, its glow fades, and the friends learn about honesty.",
+      "summary": "While exploring Dreamland, Zaynab and Buzzbee discover magical glowberries that shine with the light of truth. But when their playful friend Tobi hides one berry for himself, its gentle glow begins to fade, and the friends learn that our hearts shine brightest when we tell the truth.",
       "values": [
         "honesty"
       ],
       "guide": {
         "before": "Ask: how do you feel inside when you tell the truth?",
         "talk": [
-          "What happened to the glowberry Tobi hid?",
-          "How did Tobi make things right?",
-          "Why does honesty make us shine?"
+          "Why do you think the glowberries stopped glowing when Tobi hid one?",
+          "How does being honest make our hearts feel light and bright?",
+          "Can you remember a time when you told the truth, even though it was hard? How did it feel afterwards?"
         ],
         "activity": {
-          "title": "Glow jar",
-          "text": "Fill a jar with a torch or fairy lights. Switch it on together whenever someone tells the truth about something hard."
+          "title": "Glowing hearts",
+          "text": "Draw paper hearts and colour them to show how our hearts glow when we tell the truth. Then hide small paper or pom-pom “glowberries” to find and count, and draw a short story about a time honesty made someone happy."
         },
         "remember": "Honesty makes my heart glow."
       }
@@ -875,20 +878,21 @@
       "series": "zaynab",
       "ep": 13,
       "title": "The Bridge of Friendship",
-      "summary": "An argument broke the old bridge between the squirrels and beavers. Zaynab helps rebuild it, and their friendship.",
+      "summary": "Zaynab and Buzzbee discover an old broken bridge that once connected the squirrels and beavers. After an argument, the bridge, and their friendship, was lost. Can Zaynab help them rebuild what was lost?",
       "values": [
         "friendship"
       ],
       "guide": {
         "before": "Ask: have you ever had an argument with a friend?",
         "talk": [
-          "Why was the bridge broken?",
-          "How did Zaynab help the squirrels and beavers?",
-          "How can we make up after an argument?"
+          "Why do you think the bridge broke when the squirrels and beavers argued?",
+          "How did they feel before and after they forgave each other?",
+          "What does it mean that forgiveness takes courage?",
+          "Can you think of a time you said sorry first? How did it make your heart feel?"
         ],
         "activity": {
-          "title": "Build a bridge",
-          "text": "Build a bridge from blocks, lolly sticks or books between two \"islands\". Say sorry and forgive while you build."
+          "title": "Bridge of Friendship",
+          "text": "Draw your own Bridge of Friendship! On one side, draw yourself; on the other, someone you care about. Decorate the bridge with words like Kindness, Forgiveness and Peace."
         },
         "remember": "Saying sorry builds bridges."
       }
@@ -898,20 +902,22 @@
       "series": "zaynab",
       "ep": 14,
       "title": "The Rainbow of Emotions",
-      "summary": "Feeling overwhelmed, Zaynab finds a rainbow behind a waterfall that helps her name each feeling.",
+      "summary": "When Zaynab feels overwhelmed, a shimmering rainbow behind a waterfall helps her recognise each feeling, calm, hopeful, loved and even worried, one beautiful colour at a time.",
       "values": [
         "feelings"
       ],
       "guide": {
         "before": "Ask: can you name a feeling you had today?",
         "talk": [
-          "What colours were in the rainbow?",
-          "Which feeling did each colour show?",
-          "Which colour are you feeling right now?"
+          "What was Zaynab feeling at the beginning of the story?",
+          "Which rainbow colour was your favourite? Why?",
+          "Have you ever felt overwhelmed like Zaynab? What helped you feel better?",
+          "Why is it helpful to name our feelings?",
+          "What does this story teach us about emotions?"
         ],
         "activity": {
           "title": "Feelings rainbow",
-          "text": "Draw a rainbow and label each stripe with a feeling. Point to how you feel each morning this week."
+          "text": "Make a rainbow together and label each colour with a feeling (happy, calm, sad, hopeful, loved, worried), then point to the colour that matches how you feel. Your child can draw their own rainbow with a moment for each feeling, or retell Zaynab's story in their own words."
         },
         "remember": "All feelings are okay. I can name them."
       },
@@ -922,7 +928,7 @@
       "series": "zaynab",
       "ep": 15,
       "title": "The Beauty of Sincere Effort",
-      "summary": "Zaynab's sand masjid keeps collapsing. With Buzzbee and Kuku, she learns about patience and trusting Allah.",
+      "summary": "Zaynab sets out to build a beautiful sand masjid, but no matter how hard she tries, it keeps falling apart. Feeling discouraged, she learns an important lesson about patience, effort and trusting Allah, with a little help from Buzzbee and a wise owl named Kuku.",
       "values": [
         "effort",
         "patience"
@@ -930,13 +936,13 @@
       "guide": {
         "before": "Ask: what do you do when something keeps going wrong?",
         "talk": [
-          "What kept happening to Zaynab's sand masjid?",
-          "What did Kuku teach her about trying?",
-          "What does it mean to trust Allah?"
+          "What made Zaynab feel like giving up?",
+          "Have you ever tried something that felt hard at first?",
+          "Why do you think Allah loves effort and consistency?"
         ],
         "activity": {
-          "title": "Try-again tower",
-          "text": "Build a tower from cups or blocks. Every time it falls, say \"In Sha Allah\" and try again together."
+          "title": "Try again",
+          "text": "Build something together with sand or blocks and talk about trying again when it falls. Practise a small daily good habit and track it for a week, and ask your child: what is one thing you want to keep trying at?"
         },
         "remember": "I try my best and trust Allah with the rest."
       }
@@ -946,7 +952,7 @@
       "series": "little-village",
       "ep": 1,
       "title": "Why Won't My Seed Grow?",
-      "summary": "Maryam and her friends plant their own seeds. With a little guidance from Uncle Hadi, they discover that growing takes care, patience and time.",
+      "summary": "Maryam and her friends plant their very own seeds, but waiting for them to grow is harder than they expected! With a little guidance from Uncle Hadi, Maryam, Haya, Zaynab and Alaya discover that growing takes care, patience and time.",
       "values": [
         "patience",
         "effort"
@@ -954,13 +960,14 @@
       "guide": {
         "before": "Ask: have you ever waited for something to grow?",
         "talk": [
-          "Why did Maryam feel worried when her seed didn't come up straight away?",
-          "What did the friends do each day to look after their seeds?",
-          "Zaynab's seed hadn't come up yet. Why is it okay to grow at our own pace?"
+          "How did Maryam feel when she couldn't see a sprout?",
+          "What can we do while we're waiting for something?",
+          "Do all plants, and people, grow at the same pace?",
+          "How can we ask Allah for help when waiting feels difficult?"
         ],
         "activity": {
           "title": "Grow a seed together",
-          "text": "With a grown-up's help, plant a bean or cress seed in a cup. Water it a little each day, draw how it looks, and say Alhamdulillah when the first green shoot appears."
+          "text": "Plant a seed together, find a sunny spot, check the soil and water it when needed. Draw what you notice each day, even when nothing seems to have changed, and choose something peaceful to enjoy while you wait, such as reading, drawing or helping someone."
         },
         "remember": "I do my part, I am patient, and I trust Allah."
       }
@@ -971,7 +978,7 @@
       "ep": 2,
       "release": "2026-11-06T00:00:00+13:00",
       "title": "Haya Forgets to Say Thank You",
-      "summary": "Uncle Bilal fixes Haya's wobbly bicycle wheel. She says Alhamdulillah and rushes off to Qur'an class, but forgets to thank the person who helped her.",
+      "summary": "Haya is excited to ride her bicycle to Qur'an class. When a wobbly wheel interrupts her plans, kind Uncle Bilal fixes it for her. She says “Alhamdulillah!” and rushes off, but forgets to thank the person who helped her.",
       "values": [
         "gratitude",
         "manners"
@@ -979,13 +986,14 @@
       "guide": {
         "before": "Ask: who helped you today?",
         "talk": [
-          "Who helped you today? Did you get a chance to thank them?",
-          "Haya said “Alhamdulillah”. Why did she still go back to Uncle Bilal?",
-          "How do you think Uncle Bilal felt when Haya came back?"
+          "How did Uncle Bilal help Haya?",
+          "Why do you think Haya forgot to thank him?",
+          "What can we do if we forget to say thank you?",
+          "Who has done something kind for you today?"
         ],
         "activity": {
           "title": "Thank-you card",
-          "text": "Make a thank-you card for someone who helped your family this week. At dinner, take turns naming one person to thank and one blessing to say Alhamdulillah for."
+          "text": "Make a thank-you card for someone who has helped your family. Take turns noticing one kind thing someone did today, and practise saying “Jazakallahu khairan” (may Allah reward you with goodness) when someone helps you."
         },
         "remember": "I thank Allah, and I thank the people who help me."
       }
@@ -1344,7 +1352,7 @@
       "series": "little-village",
       "ep": 3,
       "title": "Alaya and the Thirsty Little Bird",
-      "summary": "On a hot explorer day, Alaya and Zaynab find a little bird panting under a bush. With an acorn cup, careful steps and lots of patience, they discover that kindness to even the smallest creature matters.",
+      "summary": "On a hot explorer day, Alaya and Zaynab hear a tiny cheep and find a little bird panting in the heat under a bush. Alaya tries a big wave, but the little bird needs something else. With an acorn cup, some careful steps and lots of patience, the two friends discover that kindness to even the smallest creature matters.",
       "values": [
         "mercy",
         "kindness",
@@ -1359,7 +1367,7 @@
         ],
         "activity": {
           "title": "Bird water dish",
-          "text": "With a grown-up, set out a shallow dish of fresh water for birds, with a few clean pebbles to perch on. Check it together each day and top it up."
+          "text": "With a grown-up, set out a shallow dish of fresh water for birds. Add a few clean pebbles for them to perch on, and refresh the water daily. Then go on a wildlife walk together, watch from a distance, and draw one animal you spotted when you get home."
         },
         "remember": "I am kind to animals, big and small."
       }
@@ -1370,7 +1378,7 @@
       "ep": 4,
       "release": "2026-11-20T00:00:00+13:00",
       "title": "Uncle Hadi's Story Time: The Little Ant",
-      "summary": "Maryam and Haya race to Uncle Hadi's garden and nearly step on a tiny anthill. At story time, Uncle Hadi tells them about a brave little ant from the Qur'an who looked out for her whole colony.",
+      "summary": "Stomp, stomp, stomp! Maryam and Haya are racing to Uncle Hadi's garden when they nearly step on a tiny anthill. Uncle Hadi calls them over for story time and tells them about a brave little ant who looked out for her whole colony.",
       "values": [
         "caring",
         "kindness",
@@ -1379,13 +1387,13 @@
       "guide": {
         "before": "Ask: have you ever seen ants marching in a line?",
         "talk": [
-          "Why did the little ant call out to the other ants?",
+          "Why did the little ant call out to the others?",
           "How did the pebble circle help Maryam and Haya look out for the ants?",
-          "Who could you look out for today, and how could you help?"
+          "Who could you look out for today, and what could you do to help?"
         ],
         "activity": {
           "title": "Ant watch",
-          "text": "With a grown-up, find an ant trail outside and quietly watch where the ants go, without touching or blocking their path. Then place a little circle of pebbles or leaves around their tiny home so others notice it, like Maryam and Haya."
+          "text": "Go on an ant watch together. Find a trail and quietly watch where the ants go without touching or blocking their path. At home, make a pretend anthill from playdough, place pebbles around it like Maryam and Haya, and talk about how the circle might help someone notice the tiny home."
         },
         "remember": "I look out for others, even the smallest ones."
       },
@@ -1397,7 +1405,7 @@
       "ep": 5,
       "release": "2026-11-27T00:00:00+13:00",
       "title": "Zaynab and the Wobbly Plank",
-      "summary": "Maryam bounces across the village bridge without noticing a loose plank and a sharp nail. Zaynab stops, thinks of who might get hurt, and knows just who to ask for help.",
+      "summary": "Clack! Maryam bounces across the village bridge without noticing a loose plank and a nail sticking up. But Zaynab stops. Someone could trip or hurt their foot, and she knows just who can help.",
       "values": [
         "kindness",
         "helping",
@@ -1407,12 +1415,12 @@
         "before": "Ask: have you ever seen something on the path that someone could trip over?",
         "talk": [
           "What did Zaynab notice that Maryam missed?",
-          "Why did the girls ask Uncle Bilal for help instead of fixing it themselves?",
-          "Why is a good deed still worth doing when nobody sees it?"
+          "Why did the girls ask Uncle Bilal for help?",
+          "Why is a good deed still worthwhile when nobody sees it?"
         ],
         "activity": {
           "title": "Clear the path",
-          "text": "Walk around the house together and put away toys, shoes or books that someone might trip over. Practise telling a grown-up straight away if you ever see something broken or sharp."
+          "text": "Clear a walkway together by putting away toys, shoes or books that someone might trip over. Draw a picture of one small thing you could do to help someone today, and practise telling a grown-up when you notice something broken or sharp."
         },
         "remember": "I help make the path safe, and Allah sees the good I do."
       }
@@ -1423,7 +1431,7 @@
       "ep": 6,
       "release": "2026-12-04T00:00:00+13:00",
       "title": "Maryam's Grumpy Morning",
-      "summary": "It's a grey, drizzly morning and Maryam wakes up grumpy, and soon her frown rubs off on Alaya too. At the masjid, Ustadah Amina's warm smile helps turn Maryam's morning around.",
+      "summary": "It's a grey, drizzly morning in The Little Village, and Maryam wakes up grumpy! Her frown soon rubs off on Alaya, and even her reflection in a puddle looks unhappy. But at the masjid, Ustadah Amina's warm smile helps turn her morning around.",
       "values": [
         "kindness",
         "feelings",
@@ -1434,11 +1442,12 @@
         "talk": [
           "How did Maryam feel at the start of the story?",
           "What happened when Ustadah Amina smiled at her?",
-          "Who could you share a smile with today?"
+          "What helps you when you're having a difficult morning?",
+          "How could you show kindness to someone today?"
         ],
         "activity": {
           "title": "Pass the smile",
-          "text": "Sit together in a circle and take turns passing a smile to the next person. Then draw faces showing different feelings and talk about what might help each one."
+          "text": "Play “pass the smile”: sit together and take turns passing a smile around the circle. Draw faces showing different feelings and talk about what might help each person, then choose one small act of kindness to do together today."
         },
         "remember": "A smile is a little gift I can give."
       }
@@ -1449,7 +1458,7 @@
       "ep": 7,
       "release": "2026-12-11T00:00:00+13:00",
       "title": "Haya's Too-Big Plate",
-      "summary": "At Uncle Hadi's picnic, Haya piles her plate sky-high, but soon her tummy is full and there's lots left over. A walk through the garden shows her how much care goes into one little bread roll.",
+      "summary": "Uncle Hadi has prepared a picnic, and Haya is sooo hungry! She piles her plate sky-high with bread rolls, berries and vegetable stew, but soon her tummy is full and there's still plenty left. Before she throws it away, Uncle Hadi invites her for a walk through the garden.",
       "values": [
         "moderation",
         "gratitude"
@@ -1458,12 +1467,13 @@
         "before": "Ask: what do we do when our tummy is full but there's still food on our plate?",
         "talk": [
           "Why did Haya put so much food on her plate?",
+          "How did she know her tummy had had enough?",
           "What did Uncle Hadi show her about making bread?",
           "What could we do with food we can't finish?"
         ],
         "activity": {
           "title": "Small first helping",
-          "text": "At your next meal, start with a small helping and ask for more if you're still hungry. Together, wrap up any leftovers to save for later and talk about the people who helped bring the food to your table."
+          "text": "At your next meal, start with a small helping; you can always ask for more. Talk about the people who help bring food to our table, and plan a meal using suitable leftovers, with a grown-up helping to store and prepare them."
         },
         "remember": "I take a little, and I can always ask for more."
       }
@@ -1474,7 +1484,7 @@
       "ep": 8,
       "release": "2026-12-18T00:00:00+13:00",
       "title": "Maryam's Prickly Hugs",
-      "summary": "Maryam loves big, squeezy hugs, but her prickly hugs make Alaya uncomfortable. The two friends learn two Hug Rules: ask first, and stop means stop.",
+      "summary": "Maryam LOVES hugs: big ones, tight ones, squeezy ones! But when her prickly hugs make Alaya uncomfortable, the two friends discover that caring for each other means listening, asking first and knowing when to stop.",
       "values": [
         "friendship",
         "feelings",
@@ -1484,15 +1494,43 @@
         "before": "Ask: how do you like to say hello to a friend?",
         "talk": [
           "How did Alaya feel when Maryam squeezed her?",
+          "What can you say when something makes you uncomfortable?",
           "What should we do when someone says “Please stop”?",
-          "What could you offer a friend instead of a hug?"
+          "What could we offer instead of a hug?"
         ],
         "activity": {
-          "title": "Hug, high five or wave?",
-          "text": "Take turns asking each other, “Would you like a hug, a high five or a wave?” and do whatever the other person chooses. Then practise saying “Please stop” and stopping straight away."
+          "title": "Hug Rules",
+          "text": "Make a family Hug Rules poster: “Ask first” and “Stop means stop”. Practise asking, “Would you like a hug, a high five or a wave?” and respect each answer, then role-play saying “Please stop” and stopping straight away."
         },
         "remember": "I ask first, and stop means stop."
       }
+    },
+    {
+      "id": "kCZqTTIvwqU",
+      "series": "little-village",
+      "ep": 9,
+      "title": "Haya and Alaya's Big Grumble",
+      "summary": "Haya and Alaya are building a stick fort by the stream, but two different ideas turn into one big grumble. When Haya's tail puffs up and the fort comes tumbling down, the friends learn to pause, seek Allah's help, take a breath and use kind words.",
+      "values": [
+        "feelings",
+        "friendship",
+        "patience"
+      ],
+      "guide": {
+        "before": "Ask: what does your body feel like when you're cross?",
+        "talk": [
+          "What happened when Haya and Alaya both wanted their own way?",
+          "How did Haya's body and tail show that she was feeling angry?",
+          "What helped the friends calm down?",
+          "What could they do differently next time they disagree?"
+        ],
+        "activity": {
+          "title": "Stop, sit and breathe",
+          "text": "While everyone is calm, practise stopping, sitting and taking slow breaths together. Learn “A'udhu billahi minash-shaytanir-rajim” (“I seek refuge with Allah from Shaytan, the accursed”). Then build a small fort with blocks or craft sticks, taking turns and including one idea from each person."
+        },
+        "remember": "When I feel cross, I stop, sit and breathe."
+      },
+      "release": "2026-12-25T00:00:00+13:00"
     }
   ]
 }
