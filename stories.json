@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "series": [
     {
       "slug": "little-village",
@@ -74,6 +74,7 @@
     "PaVZEhX26_o"
   ],
   "latest": [
+    "o6rlnqLUNzY",
     "kCZqTTIvwqU",
     "WaE16Ce0yrA",
     "Yy6y3sqAgNM",
@@ -1531,6 +1532,32 @@
         "remember": "When I feel cross, I stop, sit and breathe."
       },
       "release": "2026-12-25T00:00:00+13:00"
+    },
+    {
+      "id": "o6rlnqLUNzY",
+      "series": "little-village",
+      "ep": 10,
+      "title": "The New Grumpy Neighbour",
+      "summary": "The Little Village has a new neighbour! Uncle Tariq's big, bushy eyebrows make him look grumpy, and Zaynab, Haya and Maryam aren't quite sure what to make of him. But when a gust of wind sends Haya's kite into the old oak, the friends discover a side of Uncle Tariq they hadn't expected.",
+      "values": [
+        "kindness",
+        "friendship",
+        "feelings"
+      ],
+      "guide": {
+        "before": "Ask: can you always tell how someone feels just by looking at their face?",
+        "talk": [
+          "What made the friends think Uncle Tariq was grumpy?",
+          "What did Uncle Tariq do when the kite got stuck? How did that change what the friends thought of him?",
+          "If someone looks serious, what could you do to get to know them?"
+        ],
+        "activity": {
+          "title": "Guess the face",
+          "text": "Take turns making a thoughtful face, a tired face and a serious face, and guess what the other person is feeling. Talk about why it can be hard to tell from a face alone. Then make a paper kite together and, on each bow along the tail, draw or write one kind thing you could do for a neighbour."
+        },
+        "remember": "Allah looks at my heart and my good deeds."
+      },
+      "release": "2027-01-01T00:00:00+13:00"
     }
   ]
 }
