@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "series": [
     {
       "slug": "little-village",
@@ -74,6 +74,7 @@
     "PaVZEhX26_o"
   ],
   "latest": [
+    "P8mit0QrzxQ",
     "o6rlnqLUNzY",
     "kCZqTTIvwqU",
     "WaE16Ce0yrA",
@@ -1563,6 +1564,32 @@
         "remember": "Allah looks at my heart and my good deeds."
       },
       "release": "2027-01-01T00:00:00+13:00"
+    },
+    {
+      "id": "P8mit0QrzxQ",
+      "series": "little-village",
+      "ep": 11,
+      "title": "Alaya and the Cracked Teapot",
+      "summary": "Alaya and Haya are helping Ustadah Amina in her bakery when a little accident leaves a precious blue teapot cracked. Worried about what might happen, Alaya hides it, but staying quiet feels even harder when her friend gets the blame.",
+      "values": [
+        "honesty",
+        "friendship"
+      ],
+      "guide": {
+        "before": "Ask: what could you do if you broke something by accident?",
+        "talk": [
+          "Why did Alaya hide the cracked teapot?",
+          "How did Haya feel when she was blamed?",
+          "What helped Alaya find the courage to tell the truth?",
+          "If you made a mistake, who could you ask for help?"
+        ],
+        "activity": {
+          "title": "It was me",
+          "text": "Use toys to act out a small mistake, then practise saying, “It was me. I'm sorry. How can I help?” Then make a paper teapot, tear it into a few pieces and mend it together with tape or golden paper strips."
+        },
+        "remember": "When I make a mistake, I tell the truth and help put it right."
+      },
+      "release": "2027-01-08T00:00:00+13:00"
     }
   ]
 }
